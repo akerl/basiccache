@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'basiccache'
-  s.version     = '1.0.0'
+  s.version     = ENV.fetch('GEM_VERSION', '0.0.0.dev').delete_prefix('v')
 
   s.required_ruby_version = '>= 3.0'
 
