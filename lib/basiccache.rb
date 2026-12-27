@@ -15,7 +15,7 @@ module BasicCache
     # This allows them to return the name of whatever called Cache.cache()
 
     def caller_name
-      caller_locations(2, 1).first.label
+      caller_locations(2, 1).first.label.split('#').last
     end
   end
 end
